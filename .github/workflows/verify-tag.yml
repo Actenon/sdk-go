@@ -24,14 +24,14 @@ jobs:
     name: Release tag is on main with green required checks
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
       - name: Release gate
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/release_gate.py gate --version "${GITHUB_REF_NAME#v}"
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
         with:
           go-version: stable
           cache: false

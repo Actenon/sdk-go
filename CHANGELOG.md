@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### CI
+
+- Pin GitHub Actions dependencies to immutable commit SHAs.
+
 ## [v1.1.0]
 
 ### Capability provenance (wire 1.2.0)
